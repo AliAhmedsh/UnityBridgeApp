@@ -115,7 +115,7 @@ dependencies {
         implementation jscFlavor
     }
 
-    // implementation project(':unityLibrary') // Uncomment after Unity export
+    implementation project(':unityLibrary') // Unity library module
 }
 
 apply from: file("../../node_modules/@react-native-community/cli-platform-android/native_modules.gradle"); applyNativeModulesAppBuildGradle(project)
